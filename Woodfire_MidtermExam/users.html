@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woodfire Groove - User Management</title>
+    <link rel="icon" href="images/Wooden_Groove-removebg-preview.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="images/Wooden_Groove-removebg-preview.png" alt="Woodfire Groove Logo" class="logo">
+                <h1>Woodfire Groove - User Management</h1>
+            </div>
+            <div class="header-right">
+                <span id="userInfo">Welcome, <span id="userName"></span> (<span id="userRole"></span>)</span>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </header>
+        
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="pos.html">Point of Sale</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="users.html" class="active">User Management</a></li>
+            </ul>
+        </nav>
+        
+        <main class="dashboard-main">
+            <div class="management-container">
+                <div class="management-header">
+                    <h2>User Management</h2>
+                    <div class="management-actions">
+                        <button id="addUserBtn" class="btn btn-primary">Add New User</button>
+                    </div>
+                </div>
+                
+                <div class="table-container">
+                    <table id="usersTable" class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Username</th>
+                                <th>Role</th>
+                                <th>Status</th>
+                                <th>Date Added</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Users will be populated here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- User Form Modal -->
+    <div id="userFormModal" class="form-modal">
+        <div class="form-modal-content">
+            <h2 id="formTitle">Add New User</h2>
+            <form id="userForm">
+                <input type="hidden" id="userId">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password">
+                </div>
+                <div class="form-group">
+                    <label for="role">Role</label>
+                    <select id="role" required>
+                        <option value="cashier">Cashier</option>
+                        <option value="superadmin">Super Administrator</option>
+                    </select>
+                </div>
+                <div class="form-actions">
+                    <button type="button" id="closeModalBtn" class="btn">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <script src="js/users.js"></script>
+</body>
+</html>

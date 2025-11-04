@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woodfire Groove - POS System</title>
+    <link rel="icon" href="images/Wooden_Groove-removebg-preview.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="images/Wooden_Groove-removebg-preview.png" alt="Woodfire Groove Logo" class="logo">
+                <h1>Woodfire Groove - Point of Sale</h1>
+            </div>
+            <div class="header-right">
+                <span id="userInfo">Welcome, <span id="userName"></span> (<span id="userRole"></span>)</span>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </header>
+        
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="pos.html" class="active">Point of Sale</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="users.html" id="usersLink" style="display:none;">User Management</a></li>
+            </ul>
+        </nav>
+        
+        <main class="dashboard-main">
+            <div class="container">
+                <div class="menu-section">
+                    <div class="section-title">Menu</div>
+                    <div class="menu-items">
+                        <!-- Menu items will be loaded dynamically -->
+                    </div>
+                </div>
+
+                <div class="order-section">
+                    <div class="section-title">Ordered Items</div>
+                    <div class="ordered-items" id="ordered-items-container">
+                        <!-- Ordered items will be added here dynamically -->
+                    </div>
+                    <div class="total-section">
+                        <div class="total">Total: 0 PHP</div>
+                        <input
+                            type="number"
+                            placeholder="Enter the amount here"
+                            class="payment-input"
+                        />
+                        <div class="pay-btn-container">
+                            <button class="pay-btn">Pay!</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="modal">
+        <div class="modal-content">
+            <p id="modal-message"></p>
+            <button class="close-btn">Close</button>
+        </div>
+    </div>
+
+    <script src="js/pos.js"></script>
+</body>
+</html>

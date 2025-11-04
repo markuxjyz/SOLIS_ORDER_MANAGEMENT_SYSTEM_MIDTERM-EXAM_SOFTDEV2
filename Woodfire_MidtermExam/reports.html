@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woodfire Groove - Reports</title>
+    <link rel="icon" href="images/Wooden_Groove-removebg-preview.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="images/Wooden_Groove-removebg-preview.png" alt="Woodfire Groove Logo" class="logo">
+                <h1>Woodfire Groove - Reports</h1>
+            </div>
+            <div class="header-right">
+                <span id="userInfo">Welcome, <span id="userName"></span> (<span id="userRole"></span>)</span>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </header>
+        
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="pos.html">Point of Sale</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="reports.html" class="active">Reports</a></li>
+                <li><a href="users.html" id="usersLink" style="display:none;">User Management</a></li>
+            </ul>
+        </nav>
+        
+        <main class="dashboard-main">
+            <div class="management-container">
+                <div class="management-header">
+                    <h2>Transaction Reports</h2>
+                </div>
+                
+                <div class="reports-filters">
+                    <div class="filter-group">
+                        <label for="dateStart">Start Date</label>
+                        <input type="date" id="dateStart">
+                    </div>
+                    <div class="filter-group">
+                        <label for="dateEnd">End Date</label>
+                        <input type="date" id="dateEnd">
+                    </div>
+                    <div class="filter-group">
+                        <button id="filterBtn" class="btn btn-primary">Filter</button>
+                    </div>
+                    <div class="filter-group">
+                        <button id="resetBtn" class="btn">Reset</button>
+                    </div>
+                </div>
+                
+                <div class="report-actions">
+                    <button id="printBtn" class="btn btn-primary">Print PDF Report</button>
+                </div>
+                
+                <div class="table-container">
+                    <table id="reportsTable" class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Date</th>
+                                <th>Cashier</th>
+                                <th>Items</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Reports will be populated here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="js/reports.js"></script>
+</body>
+</html>

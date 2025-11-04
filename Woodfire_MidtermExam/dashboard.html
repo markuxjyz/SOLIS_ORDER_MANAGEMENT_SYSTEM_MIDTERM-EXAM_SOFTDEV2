@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woodfire Groove - Dashboard</title>
+    <link rel="icon" href="images/Wooden_Groove-removebg-preview.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="images/Wooden_Groove-removebg-preview.png" alt="Woodfire Groove Logo" class="logo">
+                <h1>Woodfire Groove</h1>
+            </div>
+            <div class="header-right">
+                <span id="userInfo">Welcome, <span id="userName"></span> (<span id="userRole"></span>)</span>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </header>
+        
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="pos.html" id="posLink">Point of Sale</a></li>
+                <li><a href="products.html" id="productsLink">Products</a></li>
+                <li><a href="reports.html" id="reportsLink">Reports</a></li>
+                <li><a href="users.html" id="usersLink" style="display:none;">User Management</a></li>
+            </ul>
+        </nav>
+        
+        <main class="dashboard-main">
+            <div class="welcome-section">
+                <h2>Dashboard Overview</h2>
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <h3>Today's Sales</h3>
+                        <p id="todaySales">₱0.00</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Total Orders</h3>
+                        <p id="totalOrders">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Products</h3>
+                        <p id="totalProducts">0</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="quick-actions">
+                <h3>Quick Actions</h3>
+                <div class="action-buttons">
+                    <button class="action-btn" onclick="location.href='pos.html'">New Order</button>
+                    <button class="action-btn" onclick="location.href='products.html'">Manage Products</button>
+                    <button class="action-btn" onclick="location.href='reports.html'">View Reports</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
